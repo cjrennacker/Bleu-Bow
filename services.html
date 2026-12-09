@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Services & Pricing | Bleu Bow Laundry Co.</title>
+<meta name="description" content="Schedule laundry pickup in Verrado, AZ. Wash, dry and fold $35 per bag, ironing $3 per garment, pickup and delivery $10 (free over $100). See your estimate as you go.">
+<meta name="theme-color" content="#313988">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="canonical" href="https://bleubow.com/services.html">
+<meta property="og:title" content="Services & Pricing | Bleu Bow Laundry Co."><meta property="og:description" content="Schedule laundry pickup in Verrado, AZ. Wash, dry and fold $35 per bag, ironing $3 per garment, pickup and delivery $10 (free over $100). See your estimate as you go."><meta property="og:type" content="website"><meta property="og:url" content="https://bleubow.com/services.html">
+<link rel="icon" href="assets/img/icon-bow.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/styles.css">
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LaundryOrDryCleaner","name":"Bleu Bow Laundry Co.","url":"https://bleubow.com","telephone":"+14088342024","email":"hello@bleubow.com","areaServed":["Verrado","West Valley, Arizona"]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="sheet"><div class="sheet-inner"><div class="wrap">
+<header>
+  <p class="ad">Proudly serving Verrado &amp; select regions of the West Valley</p>
+  <a href="index.html" aria-label="Bleu Bow Laundry Co. home"><img class="brand" src="assets/img/logo.svg" alt="Bleu Bow Laundry Co."></a>
+  <nav class="nav" aria-label="Main"><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html" aria-current="page">Services</a><a href="contact.html">Contact</a></nav>
+</header>
+<main id="main">
+
+<section class="hero">
+  <h1>Clear pricing. Every time.</h1>
+  <p>Your estimate updates as you fill this out. After you submit, we email your receipt and a payment link.</p>
+</section>
+<div class="schedule-layout">
+<form id="intake" class="form" novalidate>
+  <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+  <input type="hidden" id="frequency" name="frequency" value="once">
+
+  <fieldset>
+    <legend>1. Services</legend>
+    <div class="svc"><img class="" src="assets/img/icon-wash.svg" alt="" width="40" height="40"><div class="svc-body"><div class="svc-head"><strong>Wash, dry &amp; fold</strong><span class="svc-price">$35 / bag</span></div><p class="hint">Two bag minimum. Each bag should be a 13-gallon bag.</p><div class="stepper" role="group" aria-label="Number of bags"><button type="button" data-step="bags" data-dir="-1" aria-label="Fewer bags">&minus;</button><output id="bags-out" aria-live="polite">2</output><button type="button" data-step="bags" data-dir="1" aria-label="More bags">+</button></div></div></div>
+    <div class="svc"><img class="" src="assets/img/icon-hanger.svg" alt="" width="40" height="40"><div class="svc-body"><div class="svc-head"><label for="finish"><strong>Folded or hung?</strong></label><span class="svc-price">Included</span></div><select id="finish" name="finish"><option value="fold">Folded</option><option value="hang">Hung</option><option value="both">A mix of both</option></select><div class="notice" id="hanger-note" hidden>Please provide your own hangers. Include them with your bags and your hung items will come back on them.</div><div id="hang-notes-wrap" hidden><label for="hangNotes"><strong>Which items need to be hung?</strong></label><textarea id="hangNotes" name="hangNotes" placeholder="Example: work shirts, two dresses, the navy blazer"></textarea></div></div></div>
+    <div class="svc"><img class="" src="assets/img/icon-iron.svg" alt="" width="40" height="40"><div class="svc-body"><div class="svc-head"><strong>Ironing</strong><span class="svc-price">$3 / garment</span></div><p class="hint">Button-ups, dress pieces and more.</p><div class="stepper" role="group" aria-label="Garments to iron"><button type="button" data-step="iron" data-dir="-1" aria-label="Fewer garments to iron">&minus;</button><output id="iron-out" aria-live="polite">0</output><button type="button" data-step="iron" data-dir="1" aria-label="More garments to iron">+</button></div><div id="iron-notes-wrap" hidden><label for="ironNotes"><strong>Which items need to be ironed?</strong></label><textarea id="ironNotes" name="ironNotes" placeholder="Example: five button-ups, two pairs of slacks"></textarea></div></div></div>
+    <div class="svc"><img class="" src="assets/img/icon-truck.svg" alt="" width="40" height="40"><div class="svc-body"><div class="svc-head"><strong>Pickup &amp; delivery</strong><span class="svc-price" id="deliv-price">$10</span></div><p class="hint">Free on orders over $100.</p><div class="deliv-ask" id="deliv-ask" hidden><p id="deliv-ask-text"></p><button type="button" class="btn btn--sm" id="deliv-add">Add another bag</button></div></div></div>
+    <div class="svc"><img class="" src="assets/img/icon-calendar.svg" alt="" width="40" height="40"><div class="svc-body"><div class="svc-head"><strong>Repeat pickups</strong><span class="svc-price">Optional</span></div><p class="hint">Weekly, every other week or monthly. Repeat pickups are charged automatically.</p><div class="pills" id="repeat-row-controls"><select id="repeat-choice-1" aria-label="Repeat schedule"><option value="weekly">Weekly</option><option value="biweekly">Every other week</option><option value="monthly">Monthly</option></select><button type="button" class="btn btn--sm" id="repeat-add-1">Add to bag</button></div><p class="repeat-status" id="repeat-row-status" hidden></p></div></div>
+    <div class="field" style="margin-top:6px">
+      <label for="notes">Notes for Emily <span class="hint">(optional)</span></label>
+      <textarea id="notes" name="notes" placeholder="Stains, delicates, scent sensitivities, gate codes"></textarea>
+    </div>
+  </fieldset>
+
+  <div id="upsells" aria-live="polite" class="grid"></div>
+
+  <fieldset>
+    <legend>2. About you</legend>
+    <div class="field"><label for="name">Full name</label><input id="name" name="name" type="text" autocomplete="name" data-req></div>
+    <div class="two">
+      <div class="field"><label for="phone">Mobile phone</label><input id="phone" name="phone" type="tel" autocomplete="tel" data-req></div>
+      <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" data-req></div>
+    </div>
+  </fieldset>
+
+  <fieldset>
+    <legend>3. Pickup</legend>
+    <div class="two">
+      <div class="field"><label for="pickupDate">Pickup date</label><input id="pickupDate" name="pickupDate" type="date" data-req></div>
+      <div class="field"><label for="window">Time window</label>
+        <select id="window" name="window"><option>Morning</option><option>Midday</option><option>Afternoon</option><option>Evening</option></select></div>
+    </div>
+    <div class="field"><label for="street">Street address</label><input id="street" name="street" type="text" autocomplete="street-address" data-req></div>
+    <div class="two">
+      <div class="field"><label for="city">City</label><input id="city" name="city" type="text" autocomplete="address-level2" value="Buckeye" data-req></div>
+      <div class="field"><label for="zip">ZIP</label><input id="zip" name="zip" type="text" inputmode="numeric" autocomplete="postal-code" data-req></div>
+    </div>
+    <p class="note">We'll text to confirm your window. Proudly serving Verrado and select regions of the West Valley. Not sure about your area? <a href="contact.html#area">Check the map</a>.</p>
+  </fieldset>
+
+  <div class="upsell" id="repeat-card">
+    <img class="" src="assets/img/icon-calendar.svg" alt="" width="36" height="36">
+    <div class="ubody">
+      <p><b>Make it a repeat pickup?</b> Laundry piles up every week. Pick a schedule and we'll hold your day. This is the same option as in Services above. Repeat pickups are charged automatically.</p>
+      <div class="pills">
+        <select id="repeat-choice" aria-label="Repeat schedule"><option value="weekly">Weekly</option><option value="biweekly">Every other week</option><option value="monthly">Monthly</option></select>
+        <button type="button" class="btn" id="repeat-add">Add to bag</button>
+      </div>
+    </div>
+  </div>
+  <div class="notice" id="repeat-note" hidden>
+    <label class="choice" style="border:0;padding:0"><input type="checkbox" id="autopay" name="autopay"><span>I understand repeat pickups are charged to me automatically each time. I can text or call to change or stop them.</span></label>
+  </div>
+
+  <div class="sticky-total">
+    <button id="submit" class="btn btn--primary btn--block" type="submit">Schedule Pickup &middot; <span id="total-btn">$80</span></button>
+  </div>
+  <div id="status" class="status" role="status" hidden></div>
+  <p class="note">You will get an email receipt with a secure payment link right after you submit. Nothing is charged on this page. By scheduling you agree to our <a href="terms-of-service.html">Terms of Service</a>.</p>
+</form>
+
+<aside id="side" aria-label="Your estimate">
+  <div class="tag-wrap">
+    <svg class="tag-string" viewBox="0 0 70 56" aria-hidden="true"><path d="M35 52C6 42 12 3 35 3s29 39 0 49" fill="none" stroke="#313988" stroke-width="2" stroke-linecap="round"/></svg>
+    <div class="tag">
+      <svg class="tag-shape" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M9 0H91L100 8V100H0V8Z" fill="#fff" stroke="#313988" stroke-width="2.5" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></svg><span class="hole"></span>
+      <div class="tag-head"><strong>Estimate</strong><span>No. pending</span></div>
+      <div class="tag-details" id="tag-details" hidden></div>
+      <dl id="receipt-lines"></dl>
+      <div id="tag-notes"></div>
+      <div class="barcode" aria-hidden="true"></div>
+      <p class="note" style="margin:10px 0 0">This is an estimate. Your receipt and payment link arrive by email after you submit.</p>
+    </div>
+  </div>
+</aside>
+</div>
+
+<section id="done" class="section" hidden style="text-align:center">
+  <img class="ico" src="assets/img/icon-check.svg" alt="" width="64" height="64">
+  <h2>You're on the schedule.</h2>
+  <p>Your service number is <strong id="done-num"></strong>. Your total is <strong id="done-total"></strong>.</p>
+  <p>We sent a receipt and payment link to <strong id="done-email"></strong>. Check your spam folder if you don't see it.</p>
+  <p class="note">Questions? Text or call <a href="tel:+14088342024">408.834.2024</a>.</p>
+</section>
+
+</main>
+<footer class="foot">
+  <div class="foot-grid">
+    <div class="foot-brand">
+      <a href="index.html" aria-label="Bleu Bow Laundry Co. home"><img class="brand" src="assets/img/logo.svg" alt="Bleu Bow Laundry Co."></a>
+      <p>Proudly serving Verrado &amp; select regions of the West Valley.</p>
+      <p><a href="tel:+14088342024">408.834.2024</a><br><a href="mailto:hello@bleubow.com">hello@bleubow.com</a><br><a href="https://instagram.com/bleubowlaundryco" rel="noopener">@bleubowlaundryco</a></p>
+    </div>
+    <div><h2>Explore</h2><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="services.html">Schedule Pickup</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+    <div><h2>Learn</h2><ul><li><a href="faq.html">FAQ</a></li><li><a href="blog.html">Laundry Journal</a></li></ul></div>
+    <div><h2>Legal</h2><ul><li><a href="terms-of-service.html">Terms of Service</a></li><li><a href="terms-of-use.html">Terms of Use</a></li><li><a href="privacy.html">Privacy Policy</a></li><li><a href="disclaimers.html">Disclaimers</a></li></ul></div>
+  </div>
+  <p class="copy">&copy; 2026 Bleu Bow Laundry Co. &middot; Bleubow.com</p>
+</footer>
+</div></div></div>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/pricing.js"></script>
+<script src="assets/js/schedule.js"></script>
+</body>
+</html>
